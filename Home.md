@@ -13,5 +13,9 @@ Things that have been done:
 5. Discover any nearby devices according to the GATT service profiles
 6. continuously update connection information for devices and allow the user to issue commands to the connected devices
 
-
+Things that need to be done:
+* Correctly restore data from files
+* Display data from sensors in graphs correctly
+* fix X coordinates in graphs (from unix timestamp to human readable calendar)
+* Investigate robust data exploration methods (Quickly examine outliers and other points of interest from sensordata)
 
