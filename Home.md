@@ -1,4 +1,4 @@
-Welcome to the Bluetooth_Communication_App wiki!
+This app was made by University of Illinois Urbana-Champaign Computer Engineer Undergrad Doug MacNerland for the Postharvest Loss Prevention in Developing nations. This is an android app that communicates with the Sensor/Hub architecture. 
 
 Things that have been done:
 * Service which handles bluetooth communication. Asynchronously delivers commands to connected devices and asynchronously delivers results to the app.
